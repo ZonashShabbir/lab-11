@@ -1,0 +1,16 @@
+
+.profileList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+@media (max-width: 600px) {
+  .profileList {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+}
